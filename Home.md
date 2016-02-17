@@ -1,4 +1,4 @@
-Welcome to the some_test wiki!
+## Welcome to the some_test wiki!
 
 * hola
 * adeu
