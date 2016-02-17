@@ -3,4 +3,4 @@
 * hola
 * adeu
 
-[seccio prova 2](prova2)
+[seccio prova 2](prova 2)
