@@ -1,6 +1,9 @@
-## Welcome to the some_test wiki!
+# Supertitle
 
-* hola
+## Welcome to the some_test wiki!
+___
+
+* **hola**
 * adeu
 
 [seccio prova 2](prova 2)
